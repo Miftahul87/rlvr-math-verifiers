@@ -1,0 +1,18 @@
+# expected status || response (\n is a newline) || reference
+equivalent || We get x = 3/4, so the answer is \boxed{\frac{3}{4}}. || 0.75
+equivalent || First \boxed{0.5}.\nChecking again gives \boxed{\frac{1}{2}}. || 1/2
+ambiguous || The answer is \boxed{3} or possibly \boxed{4}. || 3
+ambiguous || Answer: 3\nOn reflection.\nAnswer: 4 || 4
+equivalent || Step 1: 6*7\nThe final answer is 42. || 42
+equivalent || **Answer:** $\frac{84}{2}$ || 42
+equivalent || working...\n#### 42 || 42
+equivalent || 42 || 42
+equivalent || \boxed{x = 5} || 5
+not_equivalent || The answer is \boxed{41}. || 42
+not_equivalent || The answer is 3 or 4. || 3
+not_equivalent || The answer is 42 because six times seven is 42. || 42
+no_answer || I computed several things.\nSome of them were 42.\nIt is hard to say. || 42
+no_answer ||  || 42
+no_answer || \boxed{} || 42
+equivalent || The total is 17 but the answer is \boxed{42} || 42
+ambiguous || \boxed{42} is tempting, however it is \boxed{41}. || 42
