@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/Miftahul87/rlvr-math-verifiers/actions/workflows/ci.yml/badge.svg)](https://github.com/Miftahul87/rlvr-math-verifiers/actions/workflows/ci.yml)
 
+[![ci](https://github.com/Miftahul87/rlvr-math-verifiers/actions/workflows/ci.yml/badge.svg)](https://github.com/Miftahul87/rlvr-math-verifiers/actions/workflows/ci.yml)
+
 Deterministic **0 / 1 rewards for maths answers**, for reinforcement learning
 with verifiable rewards (RLVR) and for grading benchmarks.
 
