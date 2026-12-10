@@ -28,6 +28,15 @@ equivalent("0.333", "1/3").correct                               # False
 equivalent("0.333", "1/3", Policy(min_sig_figs=3)).status        # 'equivalent_rounded'
 ```
 
+## Install
+
+```bash
+pip install git+https://github.com/Miftahul87/rlvr-math-verifiers
+mathverify --help
+```
+
+Python 3.11+. You can also run it from a checkout with `python -m`.
+
 ## What it handles
 
 | | examples |
